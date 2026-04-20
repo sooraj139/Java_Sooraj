@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Time Tracker</string>
+    <string name="report_title">Daily Report</string>
+    <string name="enter_time">Enter Time</string>
+    <string name="view_report">View Report</string>
+    <string name="entries_today">Entries Today</string>
+    <string name="no_entries_today">No entries yet today</string>
+    <string name="last_entry">Last entry: %1$s</string>
+    <string name="col_date">Date</string>
+    <string name="col_count">Count</string>
+    <string name="no_data">No entries recorded yet.</string>
+</resources>
